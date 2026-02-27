@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thayjashwaran.S | Python Developer & ML Enthusiast</title>
+
+    <meta name="description"
+        content="Thayjashwaran.S - Python Developer specializing in Machine Learning, Data Visualization, and Web Development." />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#6366f1"
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #190b20;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass {
+            backdrop-filter: blur(12px);
+            background: rgba(32, 15, 42, 0.6);
+        }
+    </style>
+</head>
+
+<body class="text-slate-100">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full glass z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-primary">Thayjashwaran.S</h1>
+
+            <div class="space-x-6 hidden md:flex">
+                <a href="#about" class="hover:text-primary transition">About</a>
+                <a href="#projects" class="hover:text-primary transition">Projects</a>
+                <a href="#contact" class="hover:text-primary transition">Contact</a>
+            </div>
+
+            <button onclick="toggleMenu()" class="md:hidden text-2xl">☰</button>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden bg-slate-900 text-center py-4 space-y-4">
+            <a href="#about" onclick="toggleMenu()">About</a><br>
+            <a href="#projects" onclick="toggleMenu()">Projects</a><br>
+            <a href="#contact" onclick="toggleMenu()">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="min-h-screen flex items-center justify-center text-center px-6 pt-32">
+        <div>
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                Python Developer & <span class="text-primary">Machine Learning Enthusiast</span>
+            </h1>
+
+            <p class="mt-6 text-lg text-slate-300 max-w-2xl mx-auto">
+                Passionate about building intelligent systems, data-driven solutions,
+                and modern web experiences using Python and Machine Learning.
+            </p>
+
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="#projects" class="px-6 py-3 bg-primary hover:opacity-90 rounded-xl font-semibold transition">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="px-6 py-3 border border-slate-500 rounded-xl hover:border-primary transition">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-primary mb-6">About Me</h2>
+        <p class="text-slate-300 leading-relaxed">
+            I am Thayjashwaran.S, a dedicated Python developer with strong skills in web design
+            and machine learning algorithms. I enjoy building intelligent applications,
+            analyzing data, and creating efficient, scalable solutions. My focus is on
+            combining data-driven insights with practical web development to deliver
+            meaningful and impactful projects.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="py-24 bg-slate-800">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-primary mb-8">Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="bg-slate-900 p-6 rounded-xl text-center hover:scale-105 transition">Python</div>
+                <div class="bg-slate-900 p-6 rounded-xl text-center hover:scale-105 transition">Data Visualization</div>
+                <div class="bg-slate-900 p-6 rounded-xl text-center hover:scale-105 transition">Machine Learning</div>
+                <div class="bg-slate-900 p-6 rounded-xl text-center hover:scale-105 transition">Web Development</div>
+                <div class="bg-slate-900 p-6 rounded-xl text-center hover:scale-105 transition">HTML & CSS</div>
+                <div class="bg-slate-900 p-6 rounded-xl text-center hover:scale-105 transition">Tailwind CSS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-primary mb-12">Projects</h2>
+
+        <div class="grid md:grid-cols-2 gap-10">
+
+            <div class="bg-slate-800 p-8 rounded-2xl hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-4">Sentiment Analysis</h3>
+                <p class="text-slate-300">
+                    Developed a machine learning model to analyze and classify text sentiment
+                    as positive, negative, or neutral using natural language processing techniques.
+                </p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-2xl hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-4">Email Spam Detection</h3>
+                <p class="text-slate-300">
+                    Built a classification model to detect spam emails using supervised learning
+                    algorithms and text feature extraction methods.
+                </p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-2xl hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-4">Ultrasonic Radar Detection</h3>
+                <p class="text-slate-300">
+                    Designed and implemented an ultrasonic radar system to detect and measure
+                    object distance using sensor-based data processing.
+                </p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-2xl hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-4">House Price Prediction</h3>
+                <p class="text-slate-300">
+                    Implemented advanced regression techniques to predict house prices based on
+                    multiple features, improving prediction accuracy through data preprocessing
+                    and feature engineering.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 bg-slate-800 text-center px-6">
+        <h2 class="text-3xl font-bold text-primary mb-6">Contact Me</h2>
+        <p class="text-slate-300 mb-8">
+            I am open to internships, project collaborations, and full-time opportunities.
+        </p>
+
+        <a href="mailto:thayjashers@gmail.com"
+            class="px-8 py-4 bg-primary rounded-xl font-semibold hover:opacity-90 transition">
+            thayjashers@gmail.com
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-6 text-center text-slate-400 border-t border-slate-700">
+        © 2026 Thayjashwaran.S. All rights reserved.
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        }
+    </script>
+
+</body>
+
+</html>
